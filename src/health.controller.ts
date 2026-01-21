@@ -8,7 +8,7 @@ export class HealthController {
   checkHealth() {
     return {
       status: 'ok',
-      service: 'x402-payment-protocol',
+      service: 'Paytrick - An x402-payment-protocol',
       version: '1.0.0',
       timestamp: new Date().toISOString(),
     };
@@ -18,7 +18,7 @@ export class HealthController {
   checkReady() {
     return {
       ready: true,
-      service: 'x402-payment-protocol',
+      service: 'Paytrick Active',
     };
   }
 }

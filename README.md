@@ -634,16 +634,3 @@ POST /api/v1/payments/verify
 3. Enter `Bearer <your-jwt-token>` into the value field and submit.
 
 Endpoints that require JWT will show a lock icon; once authorized, Swagger will send the token in the `Authorization` header for those endpoints.
-
-## Notes & Next steps
-
-- I added Swagger/OpenAPI support and example bodies for major endpoints. To improve docs further I can:
-  - Convert all inline body types to explicit DTO classes and annotate with `@ApiProperty` for full schema generation.
-  - Add `@ApiResponse` and richer response examples.
-  - Add unit/e2e tests for key flows.
-
-If you want, I can proceed to convert the remaining inline request bodies into DTOs so the OpenAPI schemas are complete.
-
----
-
-If you'd like, I can now start the dev server to confirm docs load locally.
